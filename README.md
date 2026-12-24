@@ -14,6 +14,8 @@ The receiver reads its lists, packs and apps from here: `http://hassanfiras.me/t
 | `packs/*.txt` | every file becomes one app in the App Store |
 | `my-apps/*.zip` | finished apps for this receiver |
 | `icons/*.bmp` | store pictures, 120 x 90, 16-bit BMP |
+| `wifi.txt` | channels inside the satellite list that play over Wi-Fi |
+| `ch/*.m3u8` | made from `wifi.txt` by `make.py` |
 | `channels.db` | satellite channel list for Updates → Online Channel List |
 
 ## Change a list

@@ -7,9 +7,11 @@ packs/NAME.txt     one app per file.  First line: "# Name shown in the store".  
                    <group><name><address>
 my-apps/NAME.zip   finished apps of your own (a zip with applet.json and the .o file)
 apps.json          which ready-made apps to show, in this order
+icons/ID.bmp       picture of a store app; without it a ready-made app shows its original picture
+wifi.txt           channels inside the satellite list that play over Wi-Fi: the first line plays ch/1.m3u8, the second ch/2.m3u8 and so on
 channels.db        satellite channel list for "Online Channel List" in the Updates menu
 """
-import hashlib, io, json, os, re, struct, sys, urllib.request, zipfile
+import hashlib, io, json, os, re, struct, sys, urllib.parse, urllib.request, zipfile
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 SERVER = "http://hassanfiras.me/tv"
 STORE = "https://www.stbware.com:5576"
@@ -80,6 +82,49 @@ def check(path):
     return name[1].strip(), n
 
 
+def one_quality(text, base, height=720):
+    """A short playlist with the best picture up to "height" lines and its sound, so the receiver starts faster."""
+    if "#EXTM3U" not in text:
+        raise ValueError("not a playlist")
+    lines = text.splitlines()
+    best = None
+    for i, line in enumerate(lines):
+        if line.startswith("#EXT-X-STREAM-INF:"):
+            size = re.search(r"RESOLUTION=\d+x(\d+)", line)
+            rate = int(re.search(r"(?<!-)BANDWIDTH=(\d+)", line)[1])
+            h = int(size[1]) if size else 0
+            rank = (h <= height, h if h <= height else -h, rate)
+            address = next(x for x in lines[i + 1:] if x.strip() and not x.startswith("#"))
+            if best is None or rank > best[0]:
+                best = rank, line, urllib.parse.urljoin(base, address.strip())
+    if not best:
+        return f"#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2000000\n{base}\n"
+    out = ["#EXTM3U", "#EXT-X-VERSION:3"]
+    group = re.search(r'AUDIO="([^"]*)"', best[1])
+    for line in lines:
+        if group and line.startswith("#EXT-X-MEDIA:") and "TYPE=AUDIO" in line and f'GROUP-ID="{group[1]}"' in line:
+            out.append(re.sub(r'URI="([^"]*)"', lambda m: f'URI="{urllib.parse.urljoin(base, m[1])}"', line))
+    return "\n".join(out + [best[1], best[2]]) + "\n"
+
+
+def wifi():
+    check("wifi.txt")
+    entries = re.findall(r"^<[^<>]+><([^<>]+)><([^<>]+)>", open("wifi.txt", encoding="utf-8-sig").read(), re.M)
+    if len(entries) > 9:
+        sys.exit("wifi.txt: at most 9 channels")
+    os.makedirs("ch", exist_ok=True)
+    for i, (name, url) in enumerate(entries, 1):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                text = one_quality(r.read().decode("utf-8"), r.url)
+            open(f"ch/{i}.m3u8", "w", encoding="utf-8", newline="\n").write(text)
+            print(f"wi-fi channel {i}: {name}")
+        except (OSError, ValueError) as e:
+            if not os.path.exists(f"ch/{i}.m3u8"):
+                sys.exit(f"wifi.txt: {name} cannot be reached: {e}")
+            print(f"wi-fi channel {i}: {name} cannot be reached now, the old file stays")
+
+
 def main():
     apps = json.load(open("apps.json", encoding="utf-8"))
     if "--update" in sys.argv:
@@ -88,7 +133,7 @@ def main():
         apps = [new.get(a["id"], a) for a in apps]
         json.dump(apps, open("apps.json", "w", encoding="utf-8"), indent=1)
     full = lambda u: u if u.startswith("http") else f"{STORE}/{u}"
-    ready = [dict(a, url=full(a["url"]), icon=full(a["icon"])) for a in apps]
+    ready = [dict(a, url=full(a["url"]), icon=f"{SERVER}/icons/{a['id']}.bmp" if os.path.exists(f"icons/{a['id']}.bmp") else full(a["icon"])) for a in apps]
     os.makedirs(DIR, exist_ok=True)
     mine = []
     keep = {"applet_list.json"}
@@ -119,6 +164,8 @@ def main():
                 sys.exit(f"my-apps/{f}: the id in applet.json must start with my-")
             add(info["id"], info["title"], info["version"], data, info["id"][3:])
             print(f"app   {info['title']} {info['version']}")
+    if os.path.exists("wifi.txt"):
+        wifi()
     if os.path.exists("channels.db"):
         db = open("channels.db", "rb").read()
         if db[:4] != b"Sg8K" or db[-4:] != b"Eg8K":
