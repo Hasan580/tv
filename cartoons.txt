@@ -1,0 +1,13 @@
+# Cartoons
+<Cartoons><Gulliver's Travels 1939><https://archive.org/download/gullivers_travels1939/gullivers_travels1939.mp4>
+<Cartoons><Sita Sings the Blues><https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_480p_2150kbps.mp4>
+<Cartoons><Popeye for President><https://archive.org/download/Popeye_forPresident/Popeye_forPresident_512kb.mp4>
+<Cartoons><Popeye: Taxi-Turvy><https://archive.org/download/popeye_taxi-turvey/popeye_taxi-turvey_512kb.mp4>
+<Cartoons><Superman 1941><https://archive.org/download/superman_1941/superman_1941_512kb.mp4>
+<Cartoons><Superman: Mechanical Monsters><https://archive.org/download/superman_the_mechanical_monsters/superman_the_mechanical_monsters_512kb.mp4>
+<Cartoons><Superman: Electric Earthquake><https://archive.org/download/superman_electric_earthquake/superman_electric_earthquake_512kb.mp4>
+<Cartoons><Betty Boop: Snow White><https://archive.org/download/bb_snow_white/bb_snow_white_512kb.mp4>
+<Cartoons><Big Buck Bunny><https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4>
+<Cartoons><Elephants Dream><https://archive.org/download/ElephantsDream/ed_1024.mp4>
+<Cartoons><Sintel><https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4>
+<Cartoons><Steamboat Willie 1928><https://archive.org/download/SteamboatWillie/Steamboat%20Willie.mp4>

@@ -1,0 +1,36 @@
+# Free films
+<Classic Films><His Girl Friday 1940><https://archive.org/download/his_girl_friday/his_girl_friday.mp4>
+<Classic Films><Jungle Book 1942><https://archive.org/download/JungleBook/Jungle_Book.mp4>
+<Classic Films><The Lost World 1925><https://archive.org/download/lost_world/lost_world.mp4>
+<Classic Films><Royal Wedding 1951><https://archive.org/download/royal_wedding/royal_wedding.mp4>
+<Classic Films><The Little Princess 1939><https://archive.org/download/little_princess/little_princess.mp4>
+<Classic Films><The Stranger 1946><https://archive.org/download/TheStranger_0/The_Stranger.mp4>
+<Classic Films><Great Expectations 1946><https://archive.org/download/GreatExpectations1946/GreatExpectations1946.mp4>
+<Classic Films><Sherlock Holmes: Secret Weapon><https://archive.org/download/secret_weapon/sherlock_holmes_and_the_secret_weapon.mp4>
+<Classic Films><The Iron Mask 1929><https://archive.org/download/iron_mask/iron_mask.mp4>
+<Classic Films><Battleship Potemkin 1925><https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4>
+<Classic Films><20000 Leagues Under the Sea 1916><https://archive.org/download/20000LeaguesUndertheSea/20000_Leagues_Under_the_Sea_512kb.mp4>
+<Classic Films><Cyrano de Bergerac 1950><https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4>
+<Classic Films><Impact 1949><https://archive.org/download/impact/impact.mp4>
+<Classic Films><Suddenly 1954><https://archive.org/download/suddenly/suddenly.mp4>
+<Classic Films><Detour 1945><https://archive.org/download/Detour/Detour.mp4>
+<Comedy><Laurel and Hardy: Flying Deuces><https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4>
+<Comedy><My Favorite Brunette 1947><https://archive.org/download/my_favorite_brunette/my_favorite_brunette.mp4>
+<Comedy><Buster Keaton: The General 1926><https://archive.org/download/The_General_Buster_Keaton/The_General.mp4>
+<Charlie Chaplin><Chaplin Film Festival><https://archive.org/download/charlie_chaplin_film_fest/charlie_chaplin_film_fest.mp4>
+<Charlie Chaplin><Chaplin: The Pawnshop 1916><https://archive.org/download/CC_1916_10_02_ThePawnshop/CC_1916_10_02_ThePawnshop_512kb.mp4>
+<Charlie Chaplin><Chaplin: The Count 1916><https://archive.org/download/CC_1916_09_04_TheCount/CC_1916_09_04_TheCount_512kb.mp4>
+<Charlie Chaplin><Chaplin: The Immigrant 1917><https://archive.org/download/CC_1917_06_17_TheImmigrant/CC_1917_06_17_TheImmigrant_512kb.mp4>
+<Charlie Chaplin><Chaplin: The Cure 1917><https://archive.org/download/CC_1917_04_16_TheCure/CC_1917_04_16_TheCure_512kb.mp4>
+<Charlie Chaplin><Chaplin: The Rink 1916><https://archive.org/download/CC_1916_12_04_TheRink/CC_1916_12_04_TheRink_512kb.mp4>
+<Charlie Chaplin><Chaplin: The Vagabond 1916><https://archive.org/download/CC_1916_07_10_TheVagabond/CC_1916_07_10_TheVagabond.mp4>
+<Charlie Chaplin><Chaplin: The Floorwalker 1916><https://archive.org/download/CC_1916_05_15_TheFloorwalker/CC_1916_05_15_TheFloorwalker_512kb.mp4>
+<Charlie Chaplin><Chaplin: The Fireman 1916><https://archive.org/download/CC_1916_06_12_TheFireman/CC_1916_06_12_TheFireman_512kb.mp4>
+<Western><McLintock! 1963><https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4>
+<Western><Angel and the Badman 1947><https://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4>
+<Mystery & Horror><House on Haunted Hill 1959><https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill.mp4>
+<Mystery & Horror><Nosferatu 1922><https://archive.org/download/Nosferatu_most_complete_version_93_mins./Nosferatu_1922_Symphony_of_Horror_512kb.mp4>
+<Mystery & Horror><Carnival of Souls 1962><https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4>
+<Mystery & Horror><Phantom of the Opera 1925><https://archive.org/download/the_phantom_of_the_opera_1925/The%20Phantom%20of%20the%20Opera%20%281925%29%20Hampton%20Cut%20BDRIP%20576p%20x264%20AC3%20KJNU.mp4>
+<Science Fiction><Tears of Steel><https://archive.org/download/Tears-of-Steel/tears_of_steel_1080p.mp4>
+<Science Fiction><Teenagers from Outer Space><https://archive.org/download/teenagers_from_outerspace/Teenagers_from_Outer_Space_512kb.mp4>

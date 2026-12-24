@@ -1,0 +1,138 @@
+[
+ {
+  "id": "wyoutube",
+  "name": "YouTube",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/wyoutube_1.1.29.zip",
+  "md5": "5505acc9f79640d1e3cab04d7f9a47d3",
+  "icon": "https://www.stbware.com:5576/applets/images/wyoutube.bmp",
+  "version": "1.1.29"
+ },
+ {
+  "id": "youtubekids",
+  "name": "YouTube Kids",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/youtubekids_1.1.11.zip",
+  "md5": "5a5ed1ffcdbbdc7d27c8ffc1bcdf534e",
+  "icon": "https://www.stbware.com:5576/applets/images/youtubekids.bmp",
+  "version": "1.1.11"
+ },
+ {
+  "id": "youtubemusic",
+  "name": "YouTube Music",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/youtubemusic_1.1.9.zip",
+  "md5": "3f9e2a9a5b796b40d67788020ba6aa4e",
+  "icon": "https://www.stbware.com:5576/applets/images/youtubemusic.bmp",
+  "version": "1.1.9"
+ },
+ {
+  "id": "alquran",
+  "name": "Al-Quran",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/alquran_1.0.16.zip",
+  "md5": "110577c2b9d52464f25799f963c3c5db",
+  "icon": "https://www.stbware.com:5576/applets/images/alquran.bmp",
+  "version": "1.0.16"
+ },
+ {
+  "id": "aljazeera",
+  "name": "Al Jazeera",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/aljazeera_1.1.7.zip",
+  "md5": "e8f95d199004424b6763f469687a44ee",
+  "icon": "https://www.stbware.com:5576/applets/images/aljazeera.bmp",
+  "version": "1.1.7"
+ },
+ {
+  "id": "tiktok",
+  "name": "TikTok",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/tiktok_1.0.6.zip",
+  "md5": "383d5a2b420e6f714a63f922f9b7dae4",
+  "icon": "https://www.stbware.com:5576/applets/images/tiktok.bmp",
+  "version": "1.0.6"
+ },
+ {
+  "id": "dailymotion",
+  "name": "Dailymotion",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/dailymotion_1.0.3.zip",
+  "md5": "899b59c4bbd1d325e44ea8d8605a118f",
+  "icon": "https://www.stbware.com:5576/applets/images/dailymotion.bmp",
+  "version": "1.0.3"
+ },
+ {
+  "id": "vimeo",
+  "name": "Vimeo",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/vimeo_1.0.2.zip",
+  "md5": "420748c1e53546db043c176c4a1989a8",
+  "icon": "https://www.stbware.com:5576/applets/images/vimeo.bmp",
+  "version": "1.0.2"
+ },
+ {
+  "id": "ted",
+  "name": "TED",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/ted_1.0.1.zip",
+  "md5": "c3f91b35a93d19347fd9bbf5297491e5",
+  "icon": "https://www.stbware.com:5576/applets/images/ted.bmp",
+  "version": "1.0.1"
+ },
+ {
+  "id": "twitch",
+  "name": "Twitch",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/twitch_1.0.2.zip",
+  "md5": "d7bde4b6d67a9de6826854b4b9222b68",
+  "icon": "https://www.stbware.com:5576/applets/images/twitch.bmp",
+  "version": "1.0.2"
+ },
+ {
+  "id": "facebook",
+  "name": "Facebook Games",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/facebook_1.0.2.zip",
+  "md5": "b365f988e02e220eb1616f1296cb0539",
+  "icon": "https://www.stbware.com:5576/applets/images/facebook.bmp",
+  "version": "1.0.2"
+ },
+ {
+  "id": "aparat",
+  "name": "Aparat",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/aparat_1.0.3.zip",
+  "md5": "2a08dc38f30711ec3e72de13115a2a51",
+  "icon": "https://www.stbware.com:5576/applets/images/aparat.bmp",
+  "version": "1.0.3"
+ },
+ {
+  "id": "rutube",
+  "name": "Rutube",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/rutube_1.0.4.zip",
+  "md5": "afd72cbd79fe5b84ba31d9168adac320",
+  "icon": "https://www.stbware.com:5576/applets/images/rutube.bmp",
+  "version": "1.0.4"
+ },
+ {
+  "id": "iqiyi",
+  "name": "iQIYI",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/iqiyi_1.0.5.zip",
+  "md5": "e8e7ba7e53ee13a8b9f9eea92dde3fe5",
+  "icon": "https://www.stbware.com:5576/applets/images/iqiyi.bmp",
+  "version": "1.0.5"
+ },
+ {
+  "id": "wetv",
+  "name": "WeTV",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/wetv_1.0.9.zip",
+  "md5": "6bfb773f66f21cc676f20525fa9b9515",
+  "icon": "https://www.stbware.com:5576/applets/images/wetv.bmp",
+  "version": "1.0.9"
+ },
+ {
+  "id": "viu",
+  "name": "Viu",
+  "url": "https://www.stbware.com:5576/applets/V1.0.0/csky-ecos/viu_1.0.1.zip",
+  "md5": "e0f411fdb484c373969fb52db4c6656c",
+  "icon": "https://www.stbware.com:5576/applets/images/viu.bmp",
+  "version": "1.0.1"
+ },
+ {
+  "id": "my-chaplin",
+  "name": "Chaplin Films",
+  "url": "http://hassanfiras.me/tv/applets/V1.0.0/csky-ecos/my-chaplin_1.0.0.zip",
+  "md5": "d66a776e8610618c1f80d095622e1f36",
+  "icon": "http://hassanfiras.me/tv/icons/chaplin.bmp",
+  "version": "1.0.0"
+ }
+]

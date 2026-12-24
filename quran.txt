@@ -1,0 +1,17 @@
+# Quran TV
+<القرآن الكريم><قطر - القرآن الكريم><https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8>
+<القرآن الكريم><البحرين - القرآن الكريم><https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8>
+<القرآن الكريم><اقرأ قرآن><https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8>
+<القرآن الكريم><القرآن الكريم><https://ktvlive.online/stream/hls/ch1.m3u8>
+<القرآن الكريم><إذاعة القرآن الكريم><https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8>
+<القرآن الكريم><إذاعة القرآن - الشارقة><https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8>
+<قنوات إسلامية><مكة المكرمة><https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8>
+<قنوات إسلامية><اقرأ><https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8>
+<قنوات إسلامية><الفتح للسنة><https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8>
+<قنوات إسلامية><الإمام الحسين 2><http://ar.imamhossaintv.com/live/ih2.m3u8>
+<قنوات إسلامية><الإمام الحسين 3><http://en.imamhossaintv.com/live/ih3.m3u8>
+<قنوات إسلامية><الإمام الحسين 4><http://ur.imamhossaintv.com/live/ih4.m3u8>
+<قنوات إسلامية><الإمام الحسين 5><http://live.al-zahratv.com/live/playlist.m3u8>
+<قنوات إسلامية><الإمام الحسين 6><http://live.imamhossaintv.com/live/ih6.m3u8>
+<قنوات إسلامية><Al Qamar TV><https://streamer3.premio.link/alqamar/playlist.m3u8>
+<قنوات إسلامية><Alistiqama TV><https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8>
